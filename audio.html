@@ -1,0 +1,918 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Taller 2 - Isabelita Programmer</title>
+</head>
+
+<body>
+
+  <div class="grid-layout">
+
+    <header class="top-nav">
+      <div class="logo-area">
+        <div class="logo-placeholder">IP</div>
+        <span class="brand-name">Bienvenido al Taller 2</span>
+      </div>
+      <nav class="nav-links">
+        <a href="#" onclick="showSection('inicio'); return false;">Inicio</a>
+        <a href="#" onclick="showSection('box-model'); return false;">Grid</a>
+        <a href="#" onclick="showSection('audio-section'); return false;">Multimedia</a>
+        <a href="#" onclick="showSection('cv-section'); return false;" class="nav-cv-highlight">Mi CV</a>
+        <a href="#" onclick="showSection('contacto'); return false;">Contacto</a>
+      </nav>
+    </header>
+
+    <aside class="sidebar">
+      <div class="profile-card">
+        <div class="avatar-circle">IP</div>
+        <h2>Isabelita Programmer</h2>
+        <p class="subtitle">Desarrolladora Web</p>
+      </div>
+      <hr class="divider">
+      <nav class="sidebar-menu">
+        <a href="#" onclick="showSection('inicio'); return false;">Inicio</a>
+        <a href="#" onclick="showSection('box-model'); return false;">Grid</a>
+        <a href="#" onclick="showSection('audio-section'); return false;">Multimedia</a>
+        <a href="#" onclick="showSection('cv-section'); return false;" class="sidebar-cv-highlight">📄 Currículum Vitae</a>
+        <a href="#" onclick="showSection('contacto'); return false;">Contacto</a>
+      </nav>
+    </aside>
+
+    <!-- SECCIÓN: INICIO -->
+    <main class="main-content id-page" id="inicio">
+      <section class="hero-section">
+        <div class="hero-text-box">
+          <h2>INFORMACION DE CONTACTO</h2>
+        </div>
+        <p style="color: var(--text-muted); line-height: 1.6; margin-bottom: 20px;">
+          ¡Hola, Profe! Bienvenido a la página de inicio de mi taller. Use el menú para navegar ordenadamente por cada sección independiente.
+        </p>
+        <div class="image-container">
+          <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1200&q=80" alt="Paisaje de playa y atardecer">
+        </div>
+      </section>
+    </main>
+
+    <!-- NUEVA SECCIÓN: CURRÍCULUM VITAE (Estructura idéntica al Taller 1 integrada aquí) -->
+    <main class="main-content id-page" id="cv-section" style="display: none; padding: 0; overflow: hidden; background-color: #ffffff;">
+      <div class="container-cv-embedded">
+        <header class="cv-embedded-header">
+          <!-- Carga automática usando la ruta comprobada de tu proyecto anterior -->
+          <img class="cv-embedded-profile-img" src="assets/docs/img/image.png.jpg" alt="Foto de perfil de Isabella">
+          
+          <div class="cv-embedded-header-txt">
+            <h2>Isabella Zambrano</h2>
+            <p class="cv-embedded-subtitle">Estudiante de Desarrollo de Software</p>
+            <p class="cv-embedded-location">📍 Medellín, Colombia</p>
+            
+            <div class="cv-embedded-icons-container">
+              <a href="mailto:isabellazambranomartinez@gmail.com" title="Email"><i class="fa-solid fa-at"></i></a>
+              <a href="https://wa.me/+573234607800" target="_blank" title="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+              <a href="https://github.com/" target="_blank" title="GitHub"><i class="fa-brands fa-github-alt"></i></a>
+            </div>
+          </div>
+        </header>
+
+        <div class="cv-embedded-content-box">
+          <section class="cv-embedded-section">
+            <h2>Perfil Profesional</h2>
+            <hr class="cv-embedded-separator">
+            <p>Técnica en desarrollo de software con conocimientos básicos en desarrollo web y programación.</p>
+          </section>
+
+          <section class="cv-embedded-section">
+            <h2>Experiencia Laboral</h2>
+            <hr class="cv-embedded-separator">
+            <div class="cv-embedded-experience-list">
+              <ul>
+                <li>Desarrollo de páginas web básicas con HTML y CSS.</li>
+                <li>Técnica en informática.</li>
+              </ul>
+            </div>
+          </section>
+
+          <section class="cv-embedded-section">
+            <h2>Educación</h2>
+            <hr class="cv-embedded-separator">
+            <div class="cv-embedded-education-item">
+              <h3>Bachiller Técnico en Diseño de Software</h3>
+              <p class="cv-embedded-institution">I.E San Judas Tadeo - 2024</p>
+            </div>
+            <div class="cv-embedded-education-item">
+              <h3>Técnica en Informática</h3>
+              <p class="cv-embedded-institution">I.E San Judas Tadeo - 2024</p>
+            </div>
+          </section>
+
+          <section class="cv-embedded-section">
+            <h2>Certificaciones</h2>
+            <hr class="cv-embedded-separator">
+            <div class="cv-embedded-cert-item">
+              <h3>Introduction to HTML</h3>
+              <p class="cv-embedded-institution">SoloLearn / 2026</p>
+              <div class="cv-embedded-cert-links">
+                <a href="assets/docs/certification.png" target="_blank">📂 Ver archivo</a>
+                <a href="https://www.sololearn.com/certificates/CC-6L2KRWR8" target="_blank">🌐 Certificado Online</a>
+              </div>
+            </div>
+          </section>
+
+          <section class="cv-embedded-section">
+            <h2>Habilidades Técnicas</h2>
+            <hr class="cv-embedded-separator">
+            <div class="cv-embedded-skills-tags">
+              <span>HTML</span>
+              <span>CSS</span>
+              <span>Python básico</span>
+              <span>MySQL básico</span>
+            </div>
+          </section>
+        </div>
+      </div>
+    </main>
+
+    <!-- SECCIÓN: GRID -->
+    <main class="main-content id-page" id="box-model" style="display: none;">
+      <section class="photo-layout-container">
+        
+        <p class="intro-text">
+          El modelo de caja define cómo se comportan los elementos HTML. Consiste en márgenes (margin), bordes (border), relleno (padding) y el contenido (content).
+        </p>
+
+        <div class="blocks-grid">
+          <div class="block-card blue-card list-card">
+            <ul>
+              <li>Inicio</li>
+              <li>Informacion</li>
+              <li>Contacto</li>
+            </ul>
+          </div>
+
+          <div class="block-card purple-card category-card">
+            <div class="category-item">
+              <div class="img-mini-placeholder"></div>
+              <span>Categoría A (Instagram)</span>
+            </div>
+            <div class="category-item">
+              <div class="img-mini-placeholder"></div>
+              <span>Categoría B (Facebook)</span>
+            </div>
+          </div>
+
+          <div class="block-card lightblue-card banner-card">
+            <div class="banner-text">
+              <h1>Título Principal</h1>
+              <p>Este es un párrafo de texto para rellenar el contenido...</p>
+            </div>
+            <div class="banner-image-box">
+              <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=800&q=80" alt="Montaña de la foto">
+            </div>
+          </div>
+        </div>
+
+        <div class="bottom-row-grid">
+          <div class="green-card-info">
+            <div class="green-text">
+              <strong>Sección 1</strong>
+              <span>Descripción corta.</span>
+            </div>
+            <button class="read-more-btn"></button>
+          </div>
+
+          <div class="green-card-info">
+            <div class="green-text">
+              <strong>Sección 2</strong>
+              <span>Otra descripción.</span>
+            </div>
+            <button class="read-more-btn"></button>
+          </div>
+
+          <div class="darkblue-footer-card">
+            <span>©️ 2026 Mi Sitio Web | Términos de uso</span>
+          </div>
+        </div>
+
+      </section>
+    </main>
+
+    <!-- SECCIÓN: MULTIMEDIA -->
+    <main class="main-content id-page" id="audio-section" style="display: none;">
+      <article class="card">
+        <h3>Uso de la etiqueta &lt;audio&gt; con un archivo de internet</h3>
+        <p style="color: var(--text-muted); line-height: 1.5;">A continuación, exploraremos la etiqueta audio html para archivos de audio desde la nube de forma directa.</p>
+        <div class="audio-wrapper">
+          <audio controls class="custom-audio-player">
+            <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+          </audio>
+        </div>
+
+        <h3 style="margin-top: 30px;">Uso de la etiqueta &lt;video&gt; en HTML</h3>
+        <p style="color: var(--text-muted); line-height: 1.5;">Implementación de un reproductor de video con controles integrados, fluido y completamente responsivo:</p>
+        
+        <div class="video-wrapper" style="margin-top: 15px; max-width: 480px; width: 100%; border-radius: 8px; overflow: hidden; box-shadow: 0 4px 12px rgba(0,0,0,0.1);">
+          <video controls width="100%" preload="auto" poster="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=800&q=80">
+            <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+          </video>
+        </div>
+      </article>
+    </main>
+
+    <!-- SECCIÓN: CONTACTO -->
+    <main class="main-content id-page" id="contacto" style="display: none;">
+      <article class="card">
+        <div class="hero-text-box">
+          <h2>CONTACTO</h2>
+        </div>
+        <h3>¿Hablamos? Conéctate conmigo</h3>
+        <p style="color: var(--text-muted); line-height: 1.5; margin-bottom: 25px;">
+          ¡Profe, todo marcha excelente! Aquí tienes mis cuentas oficiales de comunicación y redes sociales. Haz clic en cualquiera de ellos para comunicarte directamente:
+        </p>
+        
+        <div class="contact-buttons-list">
+          <a href="https://wa.me/573234607800?text=Hola%20Isabella,%20viste%20tu%20taller%20de%20programación" target="_blank" rel="noopener noreferrer" class="btn-social-contact brand-whatsapp">
+            <svg class="icon-svg" viewBox="0 0 24 24">
+              <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946C.06 5.348 5.397.01 12.008.01c3.202.001 6.212 1.246 8.477 3.514 2.266 2.268 3.507 5.28 3.505 8.484-.004 6.657-5.34 11.997-11.953 11.997-2.005-.001-3.973-.502-5.717-1.456L0 24zm6.59-4.846c1.66.986 3.288 1.498 4.625 1.499 5.275 0 9.56-4.283 9.564-9.551a9.54 9.54 0 0 0-2.8-6.761A9.54 9.54 0 0 0 12.008 1.54c-5.277 0-9.56 4.284-9.564 9.552a9.497 9.497 0 0 0 1.448 4.779l-1.002 3.659 3.757-.986zm11.373-6.147c-.3-.15-1.774-.875-2.048-.975-.275-.1-.475-.15-.675.15-.2.3-.775.975-.95 1.175-.175.2-.35.225-.65.075-1.205-.6-2.015-1.11-2.814-2.486-.213-.367.213-.34.61-.137.356.183.475.225.675.525.2.3.1.575-.05.875-.15.3-.675 1.625-.825 1.975-.145.341-.29.375-.59.359-.3-.015-1.27-.47-2.42-1.494-.89-.794-1.49-1.775-1.664-2.075-.175-.3-.019-.463.13-.612.135-.133.3-.35.45-.525.143-.167.192-.284.287-.475.095-.192.047-.36-.024-.51-.071-.15-.675-1.625-.925-2.225-.244-.589-.493-.51-.675-.52-.172-.007-.368-.009-.565-.009-.196 0-.518.074-.789.374-.272.3-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.774-.725 2.024-1.425.25-.7 2.5-1.35 2.5-1.425-.05-.075-.225-.225-.525-.375z"/>
+            </svg>
+            <span>WhatsApp: 323 460 7800</span>
+          </a>
+
+          <a href="https://www.instagram.com/isa_zambrano640/" target="_blank" rel="noopener noreferrer" class="btn-social-contact brand-instagram">
+            <svg class="icon-svg" viewBox="0 0 24 24">
+              <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.051.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"/>
+            </svg>
+            <span>Instagram Oficial</span>
+          </a>
+
+          <a href="https://www.facebook.com/search/top?q=isabella%20zambrano" target="_blank" rel="noopener noreferrer" class="btn-social-contact brand-facebook">
+            <svg class="icon-svg" viewBox="0 0 24 24">
+              <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+            </svg>
+            <span>Facebook: Isabella Zambrano</span>
+          </a>
+        </div>
+      </article>
+    </main>
+
+    <footer class="main-footer">
+      <p>isabelita programmer | Todos los derechos reservados ©️ 2026.</p>
+      <div class="footer-socials">
+        <span class="icon-social fb">f</span>
+        <span class="icon-social wa">w</span>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    // Inyección de FontAwesome de forma asíncrona para que cargue los iconos de contacto del CV
+    const scriptFA = document.createElement('script');
+    scriptFA.src = "https://kit.fontawesome.com/f2e291241a.js";
+    scriptFA.crossOrigin = "anonymous";
+    document.head.appendChild(scriptFA);
+
+    function showSection(sectionId) {
+      const pages = document.querySelectorAll('.id-page');
+      pages.forEach(page => {
+        page.style.display = 'none';
+      });
+      const activePage = document.getElementById(sectionId);
+      if (activePage) {
+        activePage.style.display = 'flex';
+      }
+    }
+  </script>
+
+  <style>
+    :root {
+      --bg-global: #eef2f7;        
+      --sidebar-blue: #e0e6ed;     
+      --header-dark: #ffffff;      
+      --card-bg: #ffffff;          
+      --text-main: #1e293b;        
+      --text-muted: #64748b;       
+      --accent-purple: #0284c7;    
+    }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: var(--bg-global);
+      margin: 0;
+      padding: 20px;
+      color: var(--text-main);
+    }
+    
+    .grid-layout {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 240px 1fr;
+      gap: 20px;
+    }
+
+    .top-nav {
+      grid-column: 1 / -1;
+      background-color: var(--header-dark);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 30px;
+      border-radius: 10px;
+      box-shadow: 0 4px 12px rgba(30, 41, 59, 0.03); 
+    }
+
+    .logo-area {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .logo-placeholder {
+      background-color: var(--accent-purple);
+      color: #ffffff; 
+      padding: 6px 10px;
+      font-weight: bold;
+      border-radius: 4px;
+      font-size: 14px;
+    }
+
+    .brand-name {
+      font-size: 18px;
+      font-weight: bold;
+      color: var(--text-main);
+    }
+
+    .nav-links a {
+      color: var(--text-main);
+      text-decoration: none;
+      margin-left: 20px;
+      font-size: 15px;
+      font-weight: 500;
+      transition: color 0.3s;
+    }
+
+    .nav-links a:hover {
+      color: var(--accent-purple); 
+    }
+
+    .nav-cv-highlight {
+      color: var(--accent-purple) !important;
+      font-weight: bold !important;
+    }
+    
+    .sidebar {
+      grid-column: 1;
+      background-color: var(--sidebar-blue);
+      padding: 40px 20px;
+      border-radius: 12px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      box-shadow: 0 4px 12px rgba(30, 41, 59, 0.02);
+    }
+
+    .avatar-circle {
+      width: 70px;
+      height: 70px;
+      background-color: var(--accent-purple); 
+      color: #ffffff;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: bold;
+      font-size: 22px;
+      margin-bottom: 15px;
+      box-shadow: 0 4px 12px rgba(2, 132, 199, 0.25);
+    }
+
+    .sidebar h2 {
+      font-size: 18px;
+      margin: 0;
+      color: var(--text-main);
+    }
+
+    .sidebar .subtitle {
+      font-size: 13px;
+      color: var(--text-muted); 
+      margin: 5px 0 0 0;
+    }
+
+    .divider {
+      width: 80%;
+      border: 0;
+      border-top: 1px solid #cbd5e1; 
+      margin: 25px 0;
+    }
+
+    .sidebar-menu {
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+      width: 100%;
+    }
+
+    .sidebar-menu a {
+      color: var(--text-main);
+      text-decoration: none;
+      font-size: 14px;
+      padding: 8px;
+      border-radius: 6px;
+      font-weight: 500;
+      transition: background 0.3s, color 0.3s;
+    }
+
+    .sidebar-menu a:hover {
+      background-color: rgba(255, 255, 255, 0.6);
+      color: var(--accent-purple);
+    }
+
+    .sidebar-cv-highlight {
+      color: var(--accent-purple) !important;
+      font-weight: bold !important;
+    }
+    
+    .main-content {
+      grid-column: 2;
+      background-color: var(--card-bg);
+      border-radius: 12px;
+      padding: 25px;
+      display: flex;
+      flex-direction: column;
+      min-height: 400px; 
+      box-shadow: 0 4px 12px rgba(30, 41, 59, 0.03);
+    }
+
+    /* === ESTILOS ESTRUCTURALES DEL ANTERIOR CV (ENCAPSULADOS) === */
+    .container-cv-embedded {
+      width: 100%;
+      background-color: #ffffff;
+    }
+
+    .cv-embedded-header {
+      background-color: #070707;
+      color: #ffffff;
+      padding: 30px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      gap: 15px;
+      border-radius: 8px 8px 0 0;
+    }
+
+    .cv-embedded-header h2 {
+      font-size: 1.8em;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      margin: 0 0 5px 0;
+      color: #ffffff;
+    }
+
+    .cv-embedded-subtitle {
+      font-size: 1rem;
+      color: #bdc3c7;
+      margin: 0;
+    }
+
+    .cv-embedded-location {
+      font-size: 0.85rem;
+      color: #95a5a6;
+      margin: 5px 0 0 0;
+    }
+
+    .cv-embedded-profile-img {
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+      border: 4px solid rgba(255, 255, 255, 0.2);
+      object-fit: cover;
+      background-color: #f4f7f6;
+    }
+
+    .cv-embedded-icons-container {
+      display: flex;
+      gap: 20px;
+      margin-top: 10px;
+    }
+
+    .cv-embedded-icons-container a {
+      color: #ffffff;
+      font-size: 1.3rem;
+      transition: transform 0.2s, color 0.2s;
+      text-decoration: none;
+    }
+
+    .cv-embedded-icons-container a:hover {
+      transform: translateY(-3px);
+      color: #3498db;
+    }
+
+    .cv-embedded-content-box {
+      padding: 30px;
+    }
+
+    .cv-embedded-section {
+      padding: 15px 0;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .cv-embedded-section h2 {
+      color: #070707;
+      font-size: 1.3rem;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      margin: 0;
+    }
+
+    .cv-embedded-separator {
+      border: none;
+      height: 3px;
+      background-color: #3498db;
+      width: 60px;
+      border-radius: 2px;
+      margin: 0;
+    }
+
+    .cv-embedded-education-item, 
+    .cv-embedded-cert-item {
+      border-left: 3px solid #585b5d;
+      padding-left: 15px;
+      margin-bottom: 10px;
+    }
+
+    .cv-embedded-education-item h3,
+    .cv-embedded-cert-item h3 {
+      font-size: 1.1rem;
+      margin: 0 0 4px 0;
+      color: #1e293b;
+    }
+
+    .cv-embedded-experience-list ul {
+      list-style: none;
+      padding-left: 5px;
+      margin: 0;
+    }
+
+    .cv-embedded-experience-list li {
+      margin-bottom: 8px;
+      display: flex;
+      align-items: center;
+    }
+
+    .cv-embedded-experience-list li:before {
+      content: "•";
+      color: #3498db;
+      font-weight: bold;
+      font-size: 1.5rem;
+      margin-right: 10px;
+      line-height: 0;
+    }
+
+    .cv-embedded-institution {
+      font-size: 0.9rem;
+      color: #7f8c8d;
+      margin: 0;
+    }
+
+    .cv-embedded-cert-links {
+      margin-top: 8px;
+      display: flex;
+      gap: 15px;
+    }
+
+    .cv-embedded-cert-links a {
+      color: #3498db;
+      text-decoration: none;
+      font-size: 0.85rem;
+      font-weight: bold;
+    }
+
+    .cv-embedded-cert-links a:hover {
+      text-decoration: underline;
+    }
+
+    .cv-embedded-skills-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 5px;
+    }
+
+    .cv-embedded-skills-tags span {
+      display: inline-block;
+      padding: 5px 12px;
+      border-radius: 20px;
+      background-color: #070707;
+      color: #ffffff;
+      font-size: 0.85rem;
+      font-weight: 500;
+    }
+
+    /* Responsive interno para la cabecera */
+    @media(min-width: 768px){
+      .cv-embedded-header {
+        flex-direction: row;
+        text-align: left;
+        justify-content: flex-start;
+        padding: 30px 40px;
+      }
+      .cv-embedded-header-txt {
+        margin-left: 20px;
+      }
+    }
+    /* ======================================================== */
+
+    .hero-text-box {
+      background-color: rgba(2, 132, 199, 0.08); 
+      border: 1px solid var(--accent-purple); 
+      display: inline-block;
+      padding: 5px 15px;
+      border-radius: 4px;
+      margin-bottom: 15px;
+      align-self: flex-start;
+    }
+
+    .hero-text-box h2 {
+      margin: 0;
+      font-size: 20px;
+      font-family: 'Courier New', Courier, monospace;
+      color: var(--accent-purple); 
+    }
+
+    .image-container {
+      width: 100%;
+      margin-top: auto;
+      border-radius: 8px;
+      overflow: hidden;
+      height: 280px;
+    }
+
+    .image-container img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .card {
+      background-color: var(--card-bg);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      height: 100%;
+    }
+
+    .card h3 {
+      margin-top: 0;
+      font-size: 18px;
+      color: var(--text-main);
+    }
+
+    .audio-wrapper {
+      margin-top: 15px;
+    }
+
+    .custom-audio-player {
+      width: 100%;
+    }
+    
+    .contact-buttons-list {
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+      max-width: 360px;
+      width: 100%;
+      margin-top: 10px;
+    }
+
+    .btn-social-contact {
+      display: flex;
+      align-items: center;
+      gap: 15px;
+      padding: 12px 20px;
+      text-decoration: none;
+      color: #ffffff;
+      font-weight: 600;
+      font-size: 15px;
+      border-radius: 8px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+      transition: transform 0.2s, box-shadow 0.2s, filter 0.2s;
+    }
+
+    .btn-social-contact:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 6px 15px rgba(0,0,0,0.12);
+      filter: brightness(1.1);
+    }
+
+    .icon-svg {
+      width: 22px;
+      height: 22px;
+      fill: currentColor; 
+    }
+
+    .brand-whatsapp { background-color: #25D366; }
+    .brand-instagram { background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%); }
+    .brand-facebook { background-color: #1877F2; }
+
+    .photo-layout-container {
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+      width: 100%;
+    }
+
+    .intro-text {
+      color: #64748b;
+      font-size: 14px;
+      line-height: 1.5;
+      margin: 0 0 10px 0;
+    }
+
+    .blocks-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr 2.5fr;
+      gap: 15px;
+    }
+
+    .block-card {
+      border-radius: 12px;
+      padding: 20px;
+      min-height: 250px;
+      box-sizing: border-box;
+    }
+
+    .blue-card { background-color: #1e62d0; color: white; }
+    .purple-card { background-color: #493ecb; color: white; }
+    .lightblue-card { background-color: #3b82f6; color: white; }
+
+    .list-card {
+      display: flex;
+      align-items: center;
+      justify-content: flex-start;
+    }
+    .list-card ul {
+      list-style-type: disc;
+      padding-left: 20px;
+      margin: 0;
+      font-size: 16px;
+      line-height: 2;
+    }
+
+    .category-card {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: 20px;
+    }
+    .category-item {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-size: 15px;
+      font-weight: 500;
+    }
+    .img-mini-placeholder {
+      width: 35px;
+      height: 35px;
+      background-color: rgba(255, 255, 255, 0.2);
+      border-radius: 4px;
+    }
+
+    .banner-card {
+      display: grid;
+      grid-template-columns: 1.2fr 2fr;
+      gap: 15px;
+      align-items: center;
+    }
+    .banner-text h1 {
+      margin: 0 0 10px 0;
+      font-size: 28px;
+      font-weight: bold;
+    }
+    .banner-text p {
+      margin: 0;
+      font-size: 14px;
+      opacity: 0.9;
+      line-height: 1.4;
+    }
+    .banner-image-box {
+      width: 100%;
+      height: 100%;
+      max-height: 210px;
+      border-radius: 8px;
+      overflow: hidden;
+    }
+    .banner-image-box img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .bottom-row-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr 2.5fr;
+      gap: 15px;
+      align-items: stretch;
+    }
+
+    .green-card-info {
+      background-color: #2e7d32;
+      color: white;
+      border-radius: 12px;
+      padding: 15px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+    }
+    .green-text {
+      display: flex;
+      flex-direction: column;
+      font-size: 13px;
+    }
+    .green-text strong {
+      font-size: 15px;
+      margin-bottom: 2px;
+    }
+    .read-more-btn {
+      background-color: rgba(255, 255, 255, 0.2);
+      border: 1px solid rgba(255, 255, 255, 0.4);
+      color: white;
+      padding: 5px 8px;
+      font-size: 11px;
+      border-radius: 4px;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+    .read-more-btn:hover {
+      background-color: rgba(255, 255, 255, 0.4);
+    }
+
+    .darkblue-footer-card {
+      background-color: #405175;
+      color: #93c5fd;
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 13px;
+      font-weight: 500;
+      padding: 15px;
+    }
+
+    .main-footer {
+      grid-column: 1 / -1;
+      background-color: var(--header-dark); 
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 30px;
+      border-radius: 10px;
+      font-size: 14px;
+      color: var(--text-muted);
+      margin-top: 10px;
+      box-shadow: 0 -4px 12px rgba(30, 41, 59, 0.02);
+    }
+
+    .footer-socials {
+      display: flex;
+      gap: 10px;
+    }
+
+    .icon-social {
+      width: 28px;
+      height: 28px;
+      background-color: var(--text-muted);
+      color: #ffffff;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: bold;
+      font-size: 14px;
+    }
+    
+    @media (max-width: 768px) {
+      .grid-layout {
+        grid-template-columns: 1fr;
+      }
+      .sidebar, .main-content {
+        grid-column: 1;
+      }
+      .blocks-grid, .bottom-row-grid {
+        grid-template-columns: 1fr;
+      }
+      .banner-card {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+
+</body>
+</html>
